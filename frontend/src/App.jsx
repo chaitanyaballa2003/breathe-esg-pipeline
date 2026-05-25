@@ -4,7 +4,7 @@ import Dashboard from './components/Dashboard';
 import IngestionPortal from './components/IngestionPortal';
 import ReviewConsole from './components/ReviewConsole';
 
-const BACKEND_URL = 'http://127.0.0.1:8000';
+const BACKEND_URL = window.location.origin.includes('localhost') || window.location.origin.includes('127.0.0.1') ? 'http://127.0.0.1:8000' : window.location.origin;
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
