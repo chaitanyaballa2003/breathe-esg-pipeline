@@ -1,0 +1,22 @@
+# Python Virtual Environments & caches
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.db.sqlite3
+backend/db.sqlite3
+
+# Node dependencies & compilations
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.DS_Store
+
+# Local Env Configurations
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
